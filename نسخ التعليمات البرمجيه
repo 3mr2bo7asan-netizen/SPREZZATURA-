@@ -1,0 +1,33 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sprezzatura Links</title>
+  <style>
+    body {
+      background-color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: Arial, sans-serif;
+      font-size: 1.5rem;
+      gap: 1.5rem;
+    }
+    a {
+      color: black;
+      text-decoration: none;
+      transition: 0.2s;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <a href="https://cmh03325s063n01jh34uf3dxo.wuiltstore.com/ar/sprezzatura?fbclid=IwVERDUANsuaZleHRuA2FlbQIxMAABHoIGOFB2SDmROBNxCreFo06PF1ggSUgMbsCUjfcVsqRTT61bncCKE_PlMWX-_aem_pZUUlTmYF9znqnXMqGeoEQ" target="_blank">Our Store</a>
+  <a href="https://www.facebook.com/share/1CWiYAm2xD/" target="_blank">Facebook</a>
+  <a href="https://www.instagram.com/sprezzatura.clothes?igsh=MnY0eTE4NDRweXNt" target="_blank">Instagram</a>
+</body>
+</html>
